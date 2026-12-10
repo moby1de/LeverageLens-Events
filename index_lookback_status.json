@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-12-09T08:32:25+01:00",
+  "updated": "2026-12-10T08:37:23+01:00",
   "indices": {
     "Dax": {
       "file": "index_lookback_DAX.csv",
-      "last_date": "2026-12-08",
+      "last_date": "2026-12-09",
       "rows": 254,
       "bytes": 7083,
-      "sha256": "38f11070e05c3143705c90260dec599d139c5972e3a71d3ca9ffc914e42e1082",
+      "sha256": "4185253593ba90151e29bbacb19d17bc03067e1c605d57c7ec8e24469b8e5b35",
       "version": 1
     },
     "EURO STOXX 50": {
@@ -20,10 +20,10 @@
     },
     "S&P 500": {
       "file": "index_lookback_SP500.csv",
-      "last_date": "2026-12-08",
+      "last_date": "2026-12-09",
       "rows": 252,
       "bytes": 7753,
-      "sha256": "d6811dcc8b8ce27bccbf509f3beca31f336ca27c3a9999b6d88768dd0c6f1325",
+      "sha256": "dd9143cfcd27bece778da87e431e65d1abe941bbe75c0b5971e0d23bfdd929f2",
       "version": 1
     },
     "Dow Jones": {
