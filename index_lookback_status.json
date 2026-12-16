@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-12-15T18:19:42+01:00",
+  "updated": "2026-12-16T09:32:16+01:00",
   "indices": {
     "Dax": {
       "file": "index_lookback_DAX.csv",
-      "last_date": "2026-12-14",
-      "rows": 253,
-      "bytes": 7055,
-      "sha256": "a733392483f761272c1270057b0ac8156625ef1620b8547c96c989ea09a29eb1",
+      "last_date": "2026-12-15",
+      "rows": 254,
+      "bytes": 7083,
+      "sha256": "f2bd06b69a195908573a1d5e675afe35e8014aa1d69bbe3a0d8a37edf51fc45b",
       "version": 1
     },
     "EURO STOXX 50": {
@@ -20,18 +20,18 @@
     },
     "S&P 500": {
       "file": "index_lookback_SP500.csv",
-      "last_date": "2026-12-14",
-      "rows": 251,
-      "bytes": 7727,
-      "sha256": "6fee970fd1e859b2377695b170f3da62aa0510dbc26e16d1e809808635195a4a",
+      "last_date": "2026-12-15",
+      "rows": 252,
+      "bytes": 7758,
+      "sha256": "83c2c799d86b7e512ee06ddfc4aaed85a76d324d929d3b242fa29c1b5988f8a2",
       "version": 1
     },
     "Dow Jones": {
       "file": "index_lookback_DOW.csv",
-      "last_date": "2026-12-14",
-      "rows": 251,
-      "bytes": 8502,
-      "sha256": "4aadcef24e92fa3c6e83b6b7f29e611817e4869c914adb39e33d5ebf5c42d6ca",
+      "last_date": "2026-12-15",
+      "rows": 252,
+      "bytes": 8536,
+      "sha256": "7c65411b337b2ddeefc47628bd8d7c737c3e5f09629d040728d65a9f1221a4b6",
       "version": 1
     },
     "Nasdaq 100": {
