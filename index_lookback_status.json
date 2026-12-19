@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-12-18T12:45:47+01:00",
+  "updated": "2026-12-19T13:41:47+01:00",
   "indices": {
     "Dax": {
       "file": "index_lookback_DAX.csv",
-      "last_date": "2026-12-17",
+      "last_date": "2026-12-18",
       "rows": 254,
       "bytes": 7083,
-      "sha256": "2aa451a319d53a7fe3a64bd80109da029aed56b218287ec805bc215513fac50e",
+      "sha256": "3ee2d679d023cb2c83f23ef9f2b970b26f54cc8218923e2d83d1d707f66b690e",
       "version": 1
     },
     "EURO STOXX 50": {
