@@ -1,7 +1,7 @@
 {
-    "source": "llens_yahoo",
+    "source": "github_cache",
     "updated": "2026-12-30",
-    "last_success": "2026-12-30T18:34:34",
+    "last_success": "2026-12-30T22:52:26",
     "values": {
         "Dax": 1.382,
         "EURO STOXX 50": 1.387,
