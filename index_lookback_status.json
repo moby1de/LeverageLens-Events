@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T18:34:42+01:00",
+  "updated": "2026-12-31T00:09:03+01:00",
   "indices": {
     "Dax": {
       "file": "index_lookback_DAX.csv",
@@ -20,10 +20,10 @@
     },
     "S&P 500": {
       "file": "index_lookback_SP500.csv",
-      "last_date": "2026-12-29",
+      "last_date": "2026-12-30",
       "rows": 251,
       "bytes": 7732,
-      "sha256": "a69508b00d3309ee0349c11573d1b7123a51eb2d9ed011fd321bd745dc434d91",
+      "sha256": "45e81ee9e056ae3afd44f19d603071974554f96e9ba736819d1f32e78dab3b53",
       "version": 1
     },
     "Dow Jones": {
